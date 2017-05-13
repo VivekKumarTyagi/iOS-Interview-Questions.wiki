@@ -28,26 +28,10 @@ More advanced/specific stuff:
 
 
 
-iOS developer reading list
+****iOS developer reading list****
 
 The best way to learn and master iOS development is to read the official documentation. It can be boring but you can trust its accuracy and the information will be presented without opinion.
 
 Read documents in order where indicated.
 
-Topics
-
-Preliminary guides
-Objective-C
-Swift
-Error handling and debugging
-Views and controllers
-Networking
-Data structures
-File system
-Persistent storage
-Concurrency
-Performance
-Security
-Location
-Graphics
-
+https://gist.github.com/jkereako/ee100cd50f09a225674f#preliminary-guides
