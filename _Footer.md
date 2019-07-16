@@ -18,18 +18,18 @@ When a json Is parsed and stored in array how much retain count increases. ANS:-
 Google maps current version in use
 Google maps method
 
- Incorrect as struct can’t be of let type i.e.  let obj = A() should be var type
+ **Incorrect as struct can’t be of let type i.e.  let obj = A() should be var type**
 
-Struct A {                
-var  n: String?	       
-}			      
-let obj = A()	       
-obj.n = “ABC”	       
+_Struct A {                _
+_var  n: String?	       _
+_}			      _
+_let obj = A()	       _
+_obj.n = “ABC”_	       
 
-Class B {
-var n: String?
-}
-let obj = B()
-obj.n = “ABC”
+_Class B {_
+_var n: String?_
+_}_
+_let obj = B()_
+_obj.n = “ABC”_
 
-It is correct as class can be of let type i.e.  let obj = B() beacon class holds reference but struct holds value
+**It is correct as class can be of let type i.e.  let obj = B() beacon class holds reference but struct holds value**
