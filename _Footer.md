@@ -17,13 +17,15 @@ When a json Is parsed and stored in array how much retain count increases. ANS:-
 
 Google maps current version in use
 Google maps method
-—————————
-Struct A {                |
-var  n: String?	       |
-}			       | **Incorrect as struct can’t be of let type i.e.  let obj = A() should be var type**
-let obj = A()	       |
-obj.n = “ABC”	       |
-—————————|
+
+**Incorrect as struct can’t be of let type i.e.  let obj = A() should be var type**
+
+Struct A {                
+var  n: String?	       
+}			       
+let obj = A()	       
+obj.n = “ABC”	       
+
 Class B {
 var n: String?
 }
