@@ -1,4 +1,5 @@
-* What is defer? How does Alamofire work?
+* What is defer? 
+* How does Alamofire work?
 * How to get JSON data?
 * What are closure?
 * Control passing stmt?
@@ -15,20 +16,20 @@
 
 * What is GCD?
 * Difference between closures and blocks?
-*What is QoS and priorities?
-*Types of notification?
-*Maximum number of notification that can be send for single device?
+* What is QoS and priorities?
+* Types of notification?
+* Maximum number of notification that can be send for single device?
 
 
-*What is main method, why is it used for?
+* What is main method, why is it used for?
 
 
-*What is core data? Is it a framework or NSManagedObject? What to we do with it?
+* What is core data? Is it a framework or NSManagedObject? What to we do with it?
 
-*How many NSManagedObject can be there?
-*Difference between REST & SOAP API?
+* How many NSManagedObject can be there?
+* Difference between REST & SOAP API?
 
-*What is the use of Persistent store container?
+* What is the use of Persistent store container?
 
 * Sqlite query?
 * Are arrays in swift reference type?
