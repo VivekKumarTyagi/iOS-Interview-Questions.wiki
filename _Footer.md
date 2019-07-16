@@ -1,9 +1,9 @@
-Assign vs retain 
-*Core data migration
-*Urlsessionmanager
+* Assign vs retain 
+* Core data migration
+* Urlsessionmanager
 * AFNetworking vs ALamofire
-*AppId vs bundleId
-*TeamId
+* AppId vs bundleId
+* TeamId
 *How Reference store inside a memory?
 *Can you inherit structure?
 UIButton hierarchy
