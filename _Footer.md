@@ -1,4 +1,4 @@
-*Assign vs retain 
+1. 1. *Assign vs retain 
 *Core data migration
 *Urlsessionmanager
 *AFNetworking vs ALamofire
