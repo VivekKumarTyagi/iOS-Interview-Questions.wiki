@@ -1,7 +1,7 @@
-1. Assign vs retain 
-2.Core data migration
-3.Urlsessionmanager
-4.AFNetworking vs ALamofire
+Assign vs retain 
+Core data migration
+Urlsessionmanager
+* AFNetworking vs ALamofire
 *AppId vs bundleId
 *TeamId
 *How Reference store inside a memory?
