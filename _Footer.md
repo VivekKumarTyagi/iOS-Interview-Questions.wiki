@@ -1,11 +1,11 @@
-Assign vs retain 
-Core data migration
-Urlsessionmanager
-AFNetworking vs ALamofire
-AppId vs bundleId
-TeamId
-How Reference store inside a memory?
-Can you inherit structure?
+*Assign vs retain 
+*Core data migration
+*Urlsessionmanager
+*AFNetworking vs ALamofire
+*AppId vs bundleId
+*TeamId
+*How Reference store inside a memory?
+*Can you inherit structure?
 UIButton hierarchy
 APNS steps
 ABI stability
