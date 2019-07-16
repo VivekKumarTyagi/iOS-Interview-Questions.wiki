@@ -1,35 +1,49 @@
-* Assign vs retain 
-* Core data migration
-* Urlsessionmanager
-* AFNetworking vs ALamofire
-* AppId vs bundleId
-* TeamId
-* How Reference store inside a memory?
-* Can you inherit structure?
-* UIButton hierarchy
-* APNS steps
-* ABI stability
-* Whats new in swift5
-* Interface in swift used or not? If not whats in place of them is used?
-* If I don’t want to send data through delegates method than what is use of protocols apart from that?
-* How shared extension is used
-* When a json Is parsed and stored in array how much retain count increases. **ANS:- Number of objects in json array**
+* What is defer? How does Alamofire work?
+* How to get JSON data?
+* What are closure?
+* Control passing stmt?
+* What is ARC, how it works?
+* Core data with new addition in field and run, it will crash.Why?
+* Push notifications?
+* Difference between class and structure?
+* Difference between reference type and value type? Name some value type and reference type?
 
-* Google maps current version in use
-* Google maps method
+* Is core data single or multi threaded?
+* How to retain data in text field in tableview without using array?
+* Difference between guard and if let?
+* Difference between nil and Null?
 
- **Incorrect as struct can’t be of let type i.e.  let obj = A() should be var type**
+* What is GCD?
+* Difference between closures and blocks?
+*What is QoS and priorities?
+*Types of notification?
+*Maximum number of notification that can be send for single device?
 
-_Struct A {                _
-_var  n: String?	       _
-_}			      _
-_let obj = A()	       _
-_obj.n = “ABC”_	       
 
-_Class B {_
-_var n: String?_
-_}_
-_let obj = B()_
-_obj.n = “ABC”_
+*What is main method, why is it used for?
 
-**It is correct as class can be of let type i.e.  let obj = B() beacon class holds reference but struct holds value**
+
+*What is core data? Is it a framework or NSManagedObject? What to we do with it?
+
+*How many NSManagedObject can be there?
+*Difference between REST & SOAP API?
+
+*What is the use of Persistent store container?
+
+* Sqlite query?
+* Are arrays in swift reference type?
+* What is designated initialiser?
+* What is alternative of extension in objective-C?
+* Difference between TableView and CollectionView?
+
+
+* How to use Location Services and how to get ideal location?
+* Swift version? Xcode version?
+* How to live track something?
+* what is optional chaining and optional binding
+* Concurancy
+* Method swizzlers
+* Sorting and reverse
+* Why use MVC or MVVM
+* Category in obj-C
+* 
