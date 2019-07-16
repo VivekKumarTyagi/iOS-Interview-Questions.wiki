@@ -1,6 +1,6 @@
 Assign vs retain 
-Core data migration
-Urlsessionmanager
+*Core data migration
+*Urlsessionmanager
 * AFNetworking vs ALamofire
 *AppId vs bundleId
 *TeamId
